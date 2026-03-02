@@ -1,0 +1,20 @@
+# macOS
+.DS_Store
+
+# Backup files
+*.zip
+
+# Local settings (may contain sensitive info)
+.claude/settings.local.json
+
+# Node modules
+node_modules/
+
+# Python
+__pycache__/
+*.pyc
+.env
+
+# Generated output
+*/04-composition/output/
+*/03-production/taska-audio/

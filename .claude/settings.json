@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(/opt/homebrew/Cellar/node/25.5.0/bin/npm run dev)"
+    ]
+  }
+}
